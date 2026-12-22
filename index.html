@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ArcInput — Support &amp; Privacy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         background: #0f1113; color: #e8eaed; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 72px; }
+  h1 { font-size: 28px; margin: 0 0 4px; letter-spacing: -0.02em; }
+  p.lead { color: #9aa0a6; margin: 0 0 36px; }
+  h2 { font-size: 18px; margin: 36px 0 10px; color: #f0a868; }
+  ul { margin: 0 0 0 20px; padding: 0; }
+  li { margin: 0 0 8px; }
+  code { background: #1b1f22; padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+  a { color: #f0a868; }
+  footer { margin-top: 48px; color: #6b7075; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>ArcInput</h1>
+  <p class="lead">Weld heat input, arc energy and the margin left against a WPS limit.</p>
+
+  <h2>Support</h2>
+  <ul>
+    <li>Everything runs on device. No account, no sign-in, and no network connection is used for any calculation.</li>
+    <li>Arc energy is <code>60 × V × A / (1000 × S)</code> with travel speed in mm/min. Heat input is arc energy multiplied by the process efficiency factor, which starts at the published mid-range value for SMAW, GMAW, FCAW, SAW or GTAW and stays editable so your own procedure number can be used.</li>
+    <li>Results are shown together in kJ/mm, kJ/in, kJ/cm and J/mm, with travel speed in mm/min and ipm, so nothing has to be converted by hand.</li>
+    <li>Back-solve: enter a heat input limit and the app returns the travel speed that lands on it, <code>S = 60 × V × A × η / (1000 × Q)</code>.</li>
+    <li>Limit grading: a result is marked ok, near (90 % of the limit or more) or over, with a signed margin, so 1.40 against 1.50 reads differently from 1.02.</li>
+    <li>Deposition, wire per metre, arc time per metre and cost per metre come from wire feed speed, wire diameter, the density of the filler material, wire price and labour rate.</li>
+    <li>The preheat band keyed to carbon equivalent is a shop rule of thumb, marked as such in the app. It is not a code table.</li>
+    <li>The torch-angle card reads the phone's motion sensor only while that card is open, to show a travel angle for reference. It does not feed any calculation and nothing leaves the device.</li>
+    <li>Results are arithmetic references, not a procedure qualification. Your WPS and the applicable standard govern.</li>
+  </ul>
+  <p>Questions or a number that looks wrong? Email <a href="mailto:463102527@qq.com">463102527@qq.com</a> with the values you entered and we will re-check the math.</p>
+
+  <h2>Privacy Policy</h2>
+  <p>ArcInput does not collect data.</p>
+  <ul>
+    <li>No analytics, no advertising SDKs, no crash reporting service, no third-party code that phones home.</li>
+    <li>No account, no profile, no identifiers.</li>
+    <li>Inputs, saved runs and the last result are stored only in the app's own container on your device so the app opens where you left it. They never leave the device.</li>
+    <li>Motion sensor readings are used on device only while the torch-angle card is open, and are never stored or transmitted.</li>
+    <li>Deleting the app removes that stored data.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Xing Li — <a href="mailto:463102527@qq.com">463102527@qq.com</a></p>
+
+  <footer>© 2026 Xing Li. ArcInput is not affiliated with any welding equipment or consumable manufacturer, and is not a substitute for a qualified welding procedure specification or procedure qualification record.</footer>
+</main>
+</body>
+</html>
